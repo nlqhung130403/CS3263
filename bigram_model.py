@@ -29,8 +29,13 @@ class BigramLanguageModel:
         # Based on the user's provided rules
         self.GLOSS_MAP = {
             "X-POSS": "THEIR",
-            "X-I": "I",
+            "X-I": "ME",
             "X-Y": "THEIR",
+            "X-HE": "HIM",
+            "X-SHE": "HER",
+            "X-MY": "MY",
+            "X-IT":"IT",
+            "X-YOURSELF":"YOURSELF"
         }
 
     def _clean_gloss(self, sentence):
